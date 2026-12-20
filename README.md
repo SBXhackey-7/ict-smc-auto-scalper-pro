@@ -1,0 +1,1 @@
+# ict-smc-auto-scalper-pro
